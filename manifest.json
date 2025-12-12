@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "432Hz Frequency Shield [Switch Edition]",
+  "version": "3.0",
+  "description": "Convertisseur 432Hz avec Switch ON/OFF pour comparaison A/B en temps réel.",
+  "permissions": [
+    "scripting",
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png", 
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
