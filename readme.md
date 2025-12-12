@@ -1,6 +1,6 @@
 # 🛡️ 432Hz Frequency Shield (Infinity Edition)
 
-	⁠*Un outil de purification acoustique pour votre navigateur.* > Transforme automatiquement la fréquence standard (440Hz) en fréquence harmonique naturelle (432Hz).
+*Un outil de purification acoustique pour votre navigateur.* > Transforme automatiquement la fréquence standard (440Hz) en fréquence harmonique naturelle (432Hz).
 
 ---
 
